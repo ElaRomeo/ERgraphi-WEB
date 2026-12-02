@@ -1,5 +1,6 @@
 <!ELEMENT catalogo (producto+)>
-<!ELEMENT producto (nombre, categoria, precio)>
+<!ELEMENT producto (nombre, categoria, precio, imagen)>
 <!ELEMENT nombre (#PCDATA)>
 <!ELEMENT categoria (#PCDATA)>
 <!ELEMENT precio (#PCDATA)>
+<!ELEMENT imagen (#PCDATA)>

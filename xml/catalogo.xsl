@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <xsl:stylesheet version="1.0"
-    xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 
     <xsl:output method="html" encoding="UTF-8"/>
 
@@ -13,14 +13,41 @@
             </head>
 
             <body>
-                <table>
-                    <caption>Catálogo de productos ER Graphi</caption>
 
+                <div class="catalogo-grid">
+
+                    <xsl:for-each select="catalogo/producto">
+
+                        <article class="tarjeta-producto">
+
+                            <img src="{imagen}" alt="{nombre}"/>
+
+                            <h3>
+                                <xsl:value-of select="nombre"/>
+                            </h3>
+
+                            <p>
+                                <xsl:value-of select="categoria"/>
+                            </p>
+
+                            <p class="precio">
+                                RD$<xsl:value-of select="precio"/>
+                            </p>
+
+                        </article>
+
+                    </xsl:for-each>
+
+                </div>
+
+                <h2>Tabla de precios</h2>
+
+                <table>
                     <thead>
                         <tr>
                             <th scope="col">Producto</th>
                             <th scope="col">Categoría</th>
-                            <th scope="col">Precio RD$</th>
+                            <th scope="col">Precio</th>
                         </tr>
                     </thead>
 
@@ -29,11 +56,12 @@
                             <tr>
                                 <td><xsl:value-of select="nombre"/></td>
                                 <td><xsl:value-of select="categoria"/></td>
-                                <td><xsl:value-of select="precio"/></td>
+                                <td>RD$<xsl:value-of select="precio"/></td>
                             </tr>
                         </xsl:for-each>
                     </tbody>
                 </table>
+
             </body>
         </html>
     </xsl:template>

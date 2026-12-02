@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
 <!DOCTYPE catalogo SYSTEM "datos.dtd">
 
 <catalogo>
@@ -7,35 +6,41 @@
         <nombre>Polos personalizados</nombre>
         <categoria>Textil</categoria>
         <precio>500</precio>
+        <imagen>../img/polos.jpg</imagen>
     </producto>
 
     <producto>
         <nombre>Abrigos personalizados</nombre>
         <categoria>Textil</categoria>
         <precio>2000</precio>
+        <imagen>../img/abrigos.jpg</imagen>
     </producto>
 
     <producto>
         <nombre>DTF</nombre>
         <categoria>Estampado</categoria>
         <precio>200</precio>
+        <imagen>../img/dtf.jpg</imagen>
     </producto>
 
     <producto>
         <nombre>Vinil textil</nombre>
         <categoria>Estampado</categoria>
         <precio>150</precio>
+        <imagen>../img/vinil.jpg</imagen>
     </producto>
 
     <producto>
         <nombre>Tazas personalizadas</nombre>
         <categoria>Sublimación</categoria>
         <precio>400</precio>
+        <imagen>../img/tazas.jpg</imagen>
     </producto>
 
     <producto>
         <nombre>Termos personalizados</nombre>
         <categoria>Sublimación</categoria>
         <precio>1300</precio>
+        <imagen>../img/termos.jpg</imagen>
     </producto>
 </catalogo>

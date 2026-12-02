@@ -204,3 +204,73 @@ tbody tr:nth-child(even) {
 tbody tr:hover {
     background-color: #e5e5e5;
 }
+/* Tarjetas del catálogo */
+
+.catalogo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 15px;
+}
+
+.tarjeta-producto {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px #00000020;
+    transition: transform 0.3s;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-producto img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.tarjeta-producto h3 {
+    color: black;
+    margin: 10px 0;
+}
+
+.precio {
+    color: red;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Tablets */
+
+@media (max-width: 768px) {
+    .catalogo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Celulares */
+
+@media (max-width: 480px) {
+    .catalogo-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Logo de la empresa */
+
+.logo {
+    width: 180px;
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+@media (max-width: 480px) {
+    .logo {
+        width: 130px;
+    }
+}
