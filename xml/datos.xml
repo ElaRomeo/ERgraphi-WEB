@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+
+<catalogo>
+    <producto>
+        <nombre>Polos personalizados</nombre>
+        <categoria>Textil</categoria>
+        <precio>500</precio>
+    </producto>
+
+    <producto>
+        <nombre>Abrigos personalizados</nombre>
+        <categoria>Textil</categoria>
+        <precio>2000</precio>
+    </producto>
+
+    <producto>
+        <nombre>DTF</nombre>
+        <categoria>Estampado</categoria>
+        <precio>200</precio>
+    </producto>
+
+    <producto>
+        <nombre>Vinil textil</nombre>
+        <categoria>Estampado</categoria>
+        <precio>150</precio>
+    </producto>
+
+    <producto>
+        <nombre>Tazas personalizadas</nombre>
+        <categoria>Sublimación</categoria>
+        <precio>400</precio>
+    </producto>
+
+    <producto>
+        <nombre>Termos personalizados</nombre>
+        <categoria>Sublimación</categoria>
+        <precio>1300</precio>
+    </producto>
+</catalogo>
